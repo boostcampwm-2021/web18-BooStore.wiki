@@ -1,5 +1,5 @@
 ## Branch Strategy
-![]()
+[[images/branch_strategy.png]]
 - develop branch를 로컬로 pull한 후 feature/example branch 생성.
 - 만약 한 feature를 여러명이 담당하면, feature에서 다시 각자 아이디(ex.J010)로 브랜치 생성, feature에 통합한 후에 PR 보내기.
 - PR보낼 때 리뷰어 지정해서 리뷰하고, `Rebase And Merge`하기. 
