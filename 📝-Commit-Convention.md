@@ -1,4 +1,4 @@
-# 📝 Commit Convention
+## Commit Template
 
 ``` text
 # [타입] 제목 최대 50글자 
