@@ -1,4 +1,16 @@
-## Commit Template
+## Branch 전략
+![]()
+- develop branch를 로컬로 pull한 후 feature/example branch 생성.
+- 만약 한 feature를 여러명이 담당하면, feature에서 다시 각자 아이디(ex.J010)로 브랜치 생성, feature에 통합한 후에 PR 보내기.
+- PR보낼 때 리뷰어 지정해서 리뷰하고, `Rebase And Merge`하기. 
+- feature에서 충돌 발생 시 local에서 수정 후 merge.
+
+## PR Convention
+1. `1일 1PR 이상` 을 목표로 한다. 
+2. PR이 올라오면, 지정된 리뷰어 2명이 코드 리뷰를 진행한다.
+3. 문제가 없다면, `Rebase And Merge`한다.
+
+## Commit Convention
 
 ``` text
 # [타입] 제목 최대 50글자 
