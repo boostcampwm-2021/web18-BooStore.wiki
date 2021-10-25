@@ -1,0 +1,12 @@
+## Naming Convention
+- 폴더 
+    - camelCase
+    - 단수형
+- 파일
+    - camelCase
+    - 단수형
+    - Export Default 파일이라면, 해당 요소 이름으로 한다.
+- 컴포넌트 & 클래스 & 인터페이스
+    - PascalCase
+- 변수: camelCase
+- 함수: camelCase(동사형)
