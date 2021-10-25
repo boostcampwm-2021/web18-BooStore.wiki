@@ -1,4 +1,3 @@
-# 🚨 Issue
 ## Issue Label
 
 > ![#a228ef](https://via.placeholder.com/15/a228ef/000000?text=+) 스타일  
