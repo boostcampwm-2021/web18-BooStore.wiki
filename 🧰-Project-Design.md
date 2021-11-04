@@ -6,11 +6,13 @@
     - 리액트
 - Backend
     - express 
-    - MongoDB (ODM) -> 나중에 플젝 보고 다시 논의
+    - MongoDB & Mongoose
 - DevOps
     - Ncloud
     - CI/CD
-    - 무중단배포
+    - 무중단 배포
+    - Docker
+    - Nginx
 
 ## 요구사항 & 기능
 - 파일 메타데이터 파싱 (1)
