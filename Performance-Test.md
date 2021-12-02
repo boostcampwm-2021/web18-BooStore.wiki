@@ -36,8 +36,13 @@
 
 ### 100명의 사용자가 동시에 1개의 파일을 휴지통으로 이동한다.
 - Response time over time
+![delete-RTOT](https://user-images.githubusercontent.com/47695779/144387284-096215c8-58f5-4ebf-b119-bfef2cf9db79.png)
 - Transaction Per Second
+![delete-TPS](https://user-images.githubusercontent.com/47695779/144387253-e1cc6d60-c21b-4ad6-929f-1472002a5f13.png)
 
-###100명의 사용자가 동시에 1개의 파일을 휴지통에서 삭제한다.
+### 100명의 사용자가 동시에 1개의 파일을 휴지통에서 삭제한다.
 - Response time over time
+![delete2-RTOT](https://user-images.githubusercontent.com/47695779/144387374-3999f0d2-1161-4554-a51d-b5a26608cb19.png)
+
 - Transaction Per Second
+![delete2-TPS](https://user-images.githubusercontent.com/47695779/144387384-a4fc0666-7e20-43a2-9014-26da805310d2.png)
