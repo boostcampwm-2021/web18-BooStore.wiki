@@ -1,2 +1,3 @@
 # 업로드 흐름도
-![Upload Flow](https://user-images.githubusercontent.com/47695779/141330485-c176a5f7-8fe9-45a5-af78-652f53f96d88.png)
+![image](https://user-images.githubusercontent.com/47695779/144384336-ddaedc21-5924-49e4-be6b-21cd03e0cd18.png)
+
